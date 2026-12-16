@@ -1,0 +1,15 @@
+Alex Sample (fictional resume for demos)
+Data Analyst, 3 years
+
+Summary
+Analyst moving toward data engineering. Builds reports and small data pipelines.
+
+Experience
+Data Analyst, Example Retail Co. (2021-2024)
+- Wrote complex SQL queries on PostgreSQL to build weekly sales reports.
+- Automated data cleaning in Python and pandas; scheduled jobs on Linux with bash scripts.
+- Built dashboards in Tableau and Power BI.
+- Worked in an Agile team; used Git for version control.
+
+Skills
+Python, SQL, PostgreSQL, pandas, Tableau, Power BI, Git, Linux, Excel

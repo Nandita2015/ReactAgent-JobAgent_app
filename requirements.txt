@@ -1,0 +1,12 @@
+# Needs Python 3.11 or newer (langchain, streamlit and pandas require it). Tested on Python 3.12. Python 3.10 will NOT work.
+# Versions below are the ones this project was tested with; LangChain's API changes often.
+pandas==3.0.6
+scikit-learn==1.9.1
+langchain==1.5.2
+langgraph==1.2.24
+langchain-groq==1.2.1
+streamlit==1.67.0
+pypdf==6.17.0
+python-docx==1.2.0
+python-dotenv==1.2.4
+requests
